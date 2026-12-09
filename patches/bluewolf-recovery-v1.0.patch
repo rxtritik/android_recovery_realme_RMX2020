@@ -845,7 +845,7 @@ index f793afa..80a63b0 100644
  </recovery>
 -
 diff --git a/gui/theme/portrait_hdpi/ui.xml b/gui/theme/portrait_hdpi/ui.xml
-index 104c3f6..780a67e 100755
+index 104c3f6..730102d 100755
 --- a/gui/theme/portrait_hdpi/ui.xml
 +++ b/gui/theme/portrait_hdpi/ui.xml
 @@ -2,9 +2,9 @@
@@ -965,11 +965,42 @@ index 104c3f6..780a67e 100755
  				<longpress font="keylabel-longpress" textcolor="#5b5b5bff" x="12" y="0"/>
  				<keylabel key="0:c:8" text="Bksp" resource="backspace"/>
  				<keylabel key="0:action" text="Enter" resource="enter"/>
-@@ -723,4 +729,354 @@
+@@ -723,4 +729,386 @@
  			</keyboard>
  		</template>
  	</templates>
 -</recovery>
++	<styles>
++		<style name="text_l">
++			<font resource="font_l" color="%text_color%"/>
++		</style>
++
++		<style name="text_m_accent">
++			<font resource="font_m" color="%accent_color%"/>
++		</style>
++
++		<style name="main_button">
++			<highlight color="%highlight_color%"/>
++			<font resource="font_l" color="%text_button_color%"/>
++			<image resource="main_button"/>
++		</style>
++
++		<style name="main_button_half_height">
++			<highlight color="%highlight_color%"/>
++			<font resource="font_m" color="%text_button_color%"/>
++			<image resource="main_button_half_height"/>
++		</style>
++
++		<style name="advanced_listbox">
++			<highlight color="%fileselector_highlight_color%"/>
++			<fastscroll linecolor="%fileselector_linecolor%" rectcolor="%accent_color%" w="%fastscroll_w%" linew="%fastscroll_linew%" rectw="%fastscroll_rectw%" recth="%fastscroll_recth%"/>
++			<separator color="%fileselector_linecolor%" height="%fileselector_separatorheight%"/>
++			<dimensions lineh="%slidervalue_lineh%" linepadding="%slidervalue_padding%" sliderw="%slidervalue_sliderw%" sliderh="%slidervalue_sliderh%"/>
++			<icon selected="handle" unselected="handle"/>
++			<background color="%background_color%"/>
++			<font resource="font_m" spacing="%fileselector_spacing%" color="%text_color%" highlightcolor="%accent_color%"/>
++		</style>
++	</styles>
 +	<pages>
 +		<page name="main2">
 +			<template name="page"/>
@@ -1048,6 +1079,7 @@ index 104c3f6..780a67e 100755
 +			</text>
 +
 +			<button>
++				<fill color="%transparent%"/>
 +				<highlight color="%highlight_color%"/>
 +				<placement x="812" y="1300" w="208" h="56"/>
 +				<font resource="font_xs" color="%accent_color%"/>
