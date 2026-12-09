@@ -95,6 +95,21 @@ on property:sys.usb.config=fastboot
     restart fastbootd
 
 on boot
+    chmod 0755 /sbin/backup_imei.sh
+    chmod 0755 /sbin/disable_verity.sh
+    chmod 0755 /sbin/grab_logs.sh
+    chmod 0755 /sbin/lkpatch.sh
+    chmod 0755 /sbin/lkpatcher.py
+    chmod 0755 /sbin/lkpatcher/__init__.py
+    chmod 0755 /sbin/lkpatcher/__main__.py
+    chmod 0755 /sbin/lkpatcher/cert_bypass.py
+    chmod 0755 /sbin/lkpatcher/config.py
+    chmod 0755 /sbin/lkpatcher/exceptions.py
+    chmod 0755 /sbin/lkpatcher/main.py
+    chmod 0755 /sbin/lkpatcher/patcher.py
+    chmod 0755 /sbin/lkpatcher/policy.py
+    chmod 0755 /sbin/patch_vbmeta.sh
+    chmod 0755 /sbin/root_mgr.sh
     start health-hal-2-1
     start vendor.vibrator-default
 

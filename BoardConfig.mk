@@ -188,3 +188,5 @@ TARGET_USES_LOGD := true
 
 # Apex
 TW_EXCLUDE_APEX := true
+
+TARGET_FS_CONFIG_GEN += device/realme/RMX2020/config.fs

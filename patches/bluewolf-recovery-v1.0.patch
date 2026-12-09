@@ -845,7 +845,7 @@ index f793afa..80a63b0 100644
  </recovery>
 -
 diff --git a/gui/theme/portrait_hdpi/ui.xml b/gui/theme/portrait_hdpi/ui.xml
-index 104c3f6..730102d 100755
+index 104c3f6..176cf65 100755
 --- a/gui/theme/portrait_hdpi/ui.xml
 +++ b/gui/theme/portrait_hdpi/ui.xml
 @@ -2,9 +2,9 @@
@@ -1094,7 +1094,7 @@ index 104c3f6..730102d 100755
 +					<action function="set">tw_back=main2</action>
 +					<action function="set">tw_terminal_location=/</action>
 +					<action function="set">tw_action=terminalcommand</action>
-+					<action function="set">tw_action_param=/sbin/backup_imei.sh</action>
++					<action function="set">tw_action_param=/system/bin/sh /sbin/backup_imei.sh</action>
 +					<action function="set">tw_has_action2=0</action>
 +					<action function="set">tw_has_cancel=0</action>
 +					<action function="set">tw_text1=Backup IMEI / NVRAM?</action>
@@ -1114,7 +1114,7 @@ index 104c3f6..730102d 100755
 +					<action function="set">tw_back=main2</action>
 +					<action function="set">tw_terminal_location=/</action>
 +					<action function="set">tw_action=terminalcommand</action>
-+					<action function="set">tw_action_param=/sbin/patch_vbmeta.sh</action>
++					<action function="set">tw_action_param=/system/bin/sh /sbin/patch_vbmeta.sh</action>
 +					<action function="set">tw_has_action2=0</action>
 +					<action function="set">tw_has_cancel=0</action>
 +					<action function="set">tw_text1=Patch VBMeta (Disable AVB)?</action>
@@ -1134,7 +1134,7 @@ index 104c3f6..730102d 100755
 +					<action function="set">tw_back=main2</action>
 +					<action function="set">tw_terminal_location=/</action>
 +					<action function="set">tw_action=terminalcommand</action>
-+					<action function="set">tw_action_param=/sbin/disable_verity.sh</action>
++					<action function="set">tw_action_param=/system/bin/sh /sbin/disable_verity.sh</action>
 +					<action function="set">tw_has_action2=0</action>
 +					<action function="set">tw_has_cancel=0</action>
 +					<action function="set">tw_text1=Disable dm-verity?</action>
@@ -1154,7 +1154,7 @@ index 104c3f6..730102d 100755
 +					<action function="set">tw_back=main2</action>
 +					<action function="set">tw_terminal_location=/</action>
 +					<action function="set">tw_action=terminalcommand</action>
-+					<action function="set">tw_action_param=/sbin/root_mgr.sh</action>
++					<action function="set">tw_action_param=/system/bin/sh /sbin/root_mgr.sh</action>
 +					<action function="set">tw_has_action2=0</action>
 +					<action function="set">tw_has_cancel=0</action>
 +					<action function="set">tw_text1=Run Root Manager?</action>
@@ -1208,7 +1208,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/backup_imei.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/backup_imei.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Backup IMEI / NVRAM?</action>
@@ -1224,7 +1224,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/patch_vbmeta.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/patch_vbmeta.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Patch VBMeta (Disable AVB)?</action>
@@ -1240,7 +1240,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/disable_verity.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/disable_verity.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Disable dm-verity?</action>
@@ -1256,7 +1256,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/root_mgr.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/root_mgr.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Run Root Manager?</action>
@@ -1272,7 +1272,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/lkpatch.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/lkpatch.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Run LK Patcher?</action>
@@ -1288,7 +1288,7 @@ index 104c3f6..730102d 100755
 +						<action function="set">tw_back=advanced</action>
 +						<action function="set">tw_terminal_location=/</action>
 +						<action function="set">tw_action=terminalcommand</action>
-+						<action function="set">tw_action_param=/sbin/grab_logs.sh</action>
++						<action function="set">tw_action_param=/system/bin/sh /sbin/grab_logs.sh</action>
 +						<action function="set">tw_has_action2=0</action>
 +						<action function="set">tw_has_cancel=0</action>
 +						<action function="set">tw_text1=Collect BlueWolf Debug Logs?</action>
