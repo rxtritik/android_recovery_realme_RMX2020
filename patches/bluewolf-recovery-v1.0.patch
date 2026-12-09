@@ -1,0 +1,1341 @@
+diff --git a/gui/theme/common/languages/en.xml b/gui/theme/common/languages/en.xml
+index e284006..9574791 100755
+--- a/gui/theme/common/languages/en.xml
++++ b/gui/theme/common/languages/en.xml
+@@ -33,8 +33,8 @@
+ 		<string name="autostorage">Storage</string>
+ 
+ 		<!-- GUI XML strings -->
+-		<string name="twrp_header">Team Win Recovery Project</string>
+-		<string name="twrp_watch_header">TWRP %tw_version%</string>
++		<string name="twrp_header">BlueWolf Recovery v1.0</string>
++		<string name="twrp_watch_header">BlueWolf %tw_version%</string>
+ 		<string name="cpu_temp">CPU: %tw_cpu_temp% &#xB0;C</string>
+ 		<string name="battery_pct">Battery: %tw_battery%</string>
+ 		<string name="sort_by_name">Sort by Name</string>
+diff --git a/gui/theme/portrait_hdpi/images/logo.png b/gui/theme/portrait_hdpi/images/logo.png
+index d311a2d6fab84df562e294af2fb27ec362ef5f59..afe3847c9507a3c1fc2a684053a04bcba2a5f441 100644
+GIT binary patch
+literal 1179
+zcmeAS@N?(olHy`uVBq!ia0vp^I~W)k893O0EQY&#vKbgyl001;Ln`LHy>qs7j)zFY
+z#Yxls5+((3@ZDF`==4n3HmmjOaiJ!*SL-X+zmN5nS@q+~tY<f-FoE<_1a|JR`Nbml
+z?Csyb7nd8{eSP|J?EB}DAB@@dKId%m-|vtpKf&V57H;9P)|Q3KqXRUb2Hdf)|7-l%
+zNAKzW`~Tnl57=}fST{}oO?pq&>AW|dPW~G^f==Dt(Yp6--V078{{0O>r_$~mvdc66
+z@?hfsiZ7fd!sX(#e~bP(UG-xBxvgi#%XVMQlq;EZeEx&^9lQH|eoL5tcpyLbA<NzO
+zGa7fBO6HZ?GrP$de_$=_pO_f`m{qQzYl%?K|HrKRCM2GUiTv`nSF~co%ZXtNUJGb{
+zXnk>6wd=%h8LNUD$^}8)!apAE)Bkil&E@_#>l3vVa}F$QI-qX-Wq;NSw+F&^ABp|6
+zVVa*Jx%I?zfgdc<hTSzbjr`lhH=Z~y^uxjZvFJ|=Ciy2hTa@ITA1qP(z?ijsqvpN&
+z2duMuL!Q)f?pYjH*tJK#vHX&?*TnCNANbskYJ4hV$~Uocnz&uCqIuPixbyoNeV=?~
+ziCd|eH_>1D16Qot_7lqmet5>_d%M`pIpDv;D<<5spM#|?pfsd9cvn)_bfr&=S?UgK
+z*m3^fou(7tIcuhDz8L0qu9oS(;p@oqx9?{@`p)^MZ)KtRpM58`bJiSoew1g?cj7u{
+zjq8<&Mf1LUFvUy!JCgF@qszak2kdwH-03|o`ZJ#Cf5FZj(*63M>{<RT{8f4;zxlpW
+zOl8gb>HnM`%#YD4Dl`}VaVS+uyj+|qUeI*Xis!bI4w#1=y_DS*F5`aZHA~%bXP{&_
+z&<&<Vh2`oW0?!?@`c?RNvd|C4!}HfvBpLM_;Fl8Hxuad^2WNQaE3M~(jR*W+{aSi?
+z`l*L3aSOelJeue9VCpO-@$V)~`3A2gckX!2x#!}GA4l%GJ&^6`3b^x@<(}tziKBPh
+z4_LnvUAp79U`6`c!mi!=jr;-9D|h@BwphtoGhy@P8(-v{A27@IhTVD0QL|xh#ZlX7
+z2h?wLMcjGJSu-j1%%geEz$jfL_8l0dK6i>a=UjQj^6%HDr?!XU_-(Fl{~H(6zq(7<
+zB1FJqWh>vE+*2|WzgvbqaD4as5_gGg66-#tPbHlSzy2NLwz=@dL-WSJ<J>i_Uo?wD
+zCBK=bJ<twTIec`-q^o~<%=UVBN>ykonp<yK@LSgWgXppf`I+AgpTs{E&ws!Az0>FZ
+zS?6x^Sikt9r+S#>{*6CA!5M8mh0`Y`Hr>zh`4r^yx%wSn(*vM@=7*qnZgE`~>~H^V
+z@fIl8yvelxCg<KM&wKt}$c>(~AwNj>SvT{<%@cIq1sSo|DSxTuJiO0y_lEqIf3c4?
+p<X_S+xNOY!pT&`xl$>AlLw;{d?#W~R^M8S~dAj<!taD0e0su(#8Rq~1
+
+literal 2401
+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
+Yk;qSJ;X6GN+rQUzb=mD)w$(rBU#gu$w*UYD
+
+diff --git a/gui/theme/portrait_hdpi/images/main_button.png b/gui/theme/portrait_hdpi/images/main_button.png
+index b6ca36b9cbaa07cd84fdb29e6c264f00ec51ef77..5f3913d51d05fa2625f79fae79a3ba71f5607b23 100644
+GIT binary patch
+literal 1387
+zcmeAS@N?(olHy`uVBq!ia0y~yVEh4Of8byPl5cp*mN77}8hN@nhE&XXd*|RpVM7rI
+zM_qRz1x^K~L+VTloI(${*traLmnEL}c>HMR?;TrHUw`|v^kNSqP&*djaQ5<Eaf4$L
+zk57O1{~pK0;Pd(0%fEZ47wkXKZN<?4z;C0y*@s1Z2b8T1z8z=z*R^5)zYovu3VJg(
+zOx;)e=hx5q|4STRTxb91bca>8!M(unN4N5Rvk&Qy^xiPoEZV#<UgD=|qj(vE#p@Lp
+z_Rsp;_=t~T`rO<{P3;$+`+YbsrtyZM;AVGb-6IwI{3h{oh8-un!~Etvd7gifzmUBl
+zdu`UUIS1zdc_aXoIUE0Wj>*yY{Cl=vW;_rhd~28fhjVus6S{6b|9JV_gQKzx-)7#t
+z^tN%kDL+H@+l;qUIPZPoV<<k8^=eXf5yOGnT<$&Dg$x_c^kf&SRWNV}0r4)|5A)`+
+zHzem~ykEz8@254xnvL5xZhOI~;PGG-kA}hEPXig@5B3A|VC6L@h6ej@X5YRY*k4<<
+z|2a2fgLH1jdfh5WGQTDEWAa+2=N}jhuE*!ztuV=JVsBWW*=T;0`GCykS)fd?jJ;uN
+z*_N_fVtX~^z}cv_vHsg>rzeaFv&DJu?hM{n-?TlHpP|?{<MkZfs_V}f5;jX-e>5+;
+z$k*=);{&VJvn+vm@iF5Awaw@6`rDrUwc!4~n*U$^_^-F$Q)&LUn&E+cX&J}7KR&nr
+z=>9V1HaW|Dz~B8yZI7t%AI-})3_XT@+`sj+neC6=JkhWCg~6t+d-sj*^)uJ=|B(<^
+zuJ`)DsIlW!#IJ_(6Eea-;@5H5GNj1<DB6+CT<`UUv4W+%>hbHpOdz(#N2ziw1sq67
+a><8m^g;R?rdY=>maXnrAT-G@yGywoIViw;3
+
+literal 1509
+zcmeAS@N?(olHy`uVBq!ia0y~yVEh5Z3LI=ekqFmBTOh?*;1O92l)nzbj7}P}D}aKM
+zC9V-A!TD(=<%vb94CUqJdYO6I#mR{Use1WE>9gP2NHH+57J0fjhEy=Vy{kGw$6e;Y
+z!*{mNf)myDmc9xpnNia^GiQddbehGK=jU21wRY(FsI8dRwAu8f%KM$iZy0~A4gJrk
+zUw2p-Xcq<G2JevxJH7Sye(Bhxv)*g=^CgysXMGqNnAgvK_S$5&va+(j{qHxM?YaKQ
+z?RqlFJI`k|`z4?D8U_dbV-=q-UAiQ!80;)Lf2aMdu=1snypoI!y17=1Z|0oa9<_El
+zYu)#AciwYJGB-#(PU`xzUh|Xu4wwDH)8p%YE^I#d;B?oWZ1#qGCr+Hu+<A9$e#;pV
+z*TUG=M|=#I>;HbeJ~i<;i`}t`GKK~&&$m|Y56a&iVPLpgwCTY6J3!}U%@nL)aCpGT
+z(8$hECIx4*$T0|1fDlv)!Uu8)@j>PQ5nMesK2Q=x9t$6f<)e;)1uJ?;K==)P2d?uo
+z)aZXOWoAf?+^6#4D-(n3EY(K#hN`)H?YC^&^eOVhnF0oeZyr4#mnQeyehc%z$m~$N
+z=hoXY{T;vG?dArltk`<}_1xVXH-6mx9T?YlSmhXw#6lV0Y~C^PGd$A!z@PwQOsI#c
+zP?)`g+lHZI_W|aH9lv9B7^bBDJeOc#vEQw*oQ>Z>>0SDo_3OVM4nsEpWKsh{C)@}i
+z<Iz58V7h?Y4q^y=KY8+`@lhaaMdY3NHJ?t#0aK$uIWV~uiUSiXjPc3|<f?n3K>mWb
+zdvj;Zuy6(mpr`>UUT_L-dZ9ZugO12HvOC-X<`1|!uq(=e?!wRjRQJP=!Qsxz*a!Rh
+z7(&iQy9UnDd&jgt*6`R_28XG8rk}fWJ}y4~Jv&QXwN&r1V7<%CAzJSw=j}8WG5Y-R
+zxcql<F|l2lpL-Y_-c5gczT#o4_%FuB`=TIUvY$;WwmY^%g5ktPY0Y<fr@8;U%ibEL
+zzx>4iSxWU;w`92)o-EKf{plhQbWfW;{Xa*FcH5cQnvX}@mtGCk{PKLsSI^8eW(M{k
+s{j=LM<2(!N>rzvnZl<8518Kc-%HBzaP2jqBX9I}q>FVdQ&MBb@08SL%_5c6?
+
+diff --git a/gui/theme/portrait_hdpi/images/main_button_half_height.png b/gui/theme/portrait_hdpi/images/main_button_half_height.png
+index f8a526381e4e34db99e0e989a3ccf94fc1055983..bfb8a3e48c15a1996537a7fe9d2fca8be84b597d 100644
+GIT binary patch
+literal 1038
+zcmeAS@N?(olHy`uVBq!ia0y~yVEh4Oui#(<k~|mx*f20KU-fix45^s&_Rhh=C_@p4
+zKud4)32JXb9()RRe57`%Vf(pLoy^CC|4lC_vP?gEfG4TEQYeE5s2v-~%CpOPdi;65
+z{5CU&m{WJpPVbNSwy9CPlwsXX*5v(m9~SX392YxYm;2y;=kK?NpZ{K(&3wTA!OPeE
+z@73dDBz~GU+6$HivOkzLx94xuh4cJ>qzlE%7=FAxd%?f&&z%GEM`CX<KG?GOf`8AS
+z<&pU+?-&Z^Ee`YhllW`Sfo^MtoK0GvelzR8W7u%I>%{rni{u~iF+`uud$I4p{$Fj1
+zK;iT9x_2#)=JW57e#MZmR(9>&O|JP>><yM_rlqeWZ5Te}-w>-vf6uVtOwZ;DVH*Y(
+zP9UBuUvc|0!-hNea;soMAmLFwxWizs{EywU_4WDZ@B8<|?(1a+hUA{+WBan+-#0qQ
+z>@eW~v%`gL2W~H8Z%F-?cfLQdiM?ToW~2F0<^wXDXYI26AibT3p<(})#an-?RiuAp
+zFgV+@`MY@V`3J6Y4BKYjz3{iu{zseQCs67u^Rr-^Z+x)Z2AKMk-X)*8vq-#>!Q%9)
+z9sP#K&aN^4_4MP<+Yf`c^Ur_3d_6P6|CQ$L4^IB~n=Svt@Lta!2`ByorPe!l?|rcT
+zc{bDkM=mdp3sf_#JG|Td8u$Atk<vg#y*3OnYmbT_Tg(3^JBj~*>Fx)*8>aI@*acgy
+fvE@Oa*yKMf*HzbvBm`f708-)U>gTe~DWM4f;gB!;
+
+literal 1105
+zcmeAS@N?(olHy`uVBq!ia0y~yVEh4OAK+jEk}t{%xq%dCfk$L9Q2sgyGdgL^t^f*3
+zmbgZg1m~xflqVLYGL)B>>t*I;7bhncr0V4trO$q6BgMeLe9zOxF{Fa=&A~>X4u*yW
+ze^-jHWCAhC1_|HZDDCXk;5wW!<M=|+3TLUZt5=O53*~rkHqcQ!GqWvRX-2E-WP{^>
+z=bei$HA}d^%KvWcC7q=uyKd%eW1GkSh0X2_&|kh$SE3>!EWWa5Zayeqn7rWq3WgOk
+z>%1~USJuBj`F9mF(}HtKk0vGk|26qHJHrWuPulhq&1TP@ZT&FXnnCjAZ?*rz-5uMK
+z8Bg>q|FKqH{M_rG&-+*#&e;5Qym#hxC4<qG-$2Ghh6&27;uQ=maSs?B9<a(GG3vOO
+z_!*e=KQM6YIl$a-fZGO@q3}Tsw-i*T!UrTq!-3fcm{CN)rh`N<O$UoG<>QtDx(m}R
+zjy;?<a6?fUwDrV=(1J$x1vcwNVjeJR__)jgb9M6B8s`TBB@SHPeSp~^cIlLL`T6<p
+zgY$t(WwuN89!q>GR>5#278vq(fFTcKG{mdD0|speP*1}SV5ox_4lXupR=rxG1>`=;
+z0|p9A9Ly+Hc?S&UM|!{z0WuueKn4kXpE`AFa+mf8hCfDy=8f!d8y-vq>4g{qiVq~M
+z@!SYYkrY7OQZAcU33B3m%X|3@59&fg-Hp%8UOHu)Y(XM}&Cc6*?%e4-A9tDgz+<CF
+z?=<VK8j5oq$gb?}@b0U6#dt^8_?^;zqaV+|$^5v&SYe!TU}<Y>>))qgeoy@Qa(MsU
+z^sk+*FXd4G;Oc>&9Ww$C{NLXH7LpkmCj8G<Ua^W2ptaL9fvfFGu^1>fd%F6$taD0e
+F0swW_qCfxu
+
+diff --git a/gui/theme/portrait_hdpi/images/main_button_half_height_full_width.png b/gui/theme/portrait_hdpi/images/main_button_half_height_full_width.png
+index 33a2a1aa280faf8b034c7445bfe9699fd3e27ffc..cf8250c5a6138e17fbdae7b370b01a42d6eefd3e 100644
+GIT binary patch
+literal 1401
+zcmeAS@N?(olHy`uVBq!ia0y~yVEzDPui#(<lI~fooD2-C4xTQKAr*7p-gOL$aujj6
+zXm&V9VfKYJ3a8I=P0BgMYhl_fq8YMb%KhFri*y%9(X(GZ{W>TC)J_68kY4gRQT>1A
+zpRbAO%nS?%R_5jJt3R^wId8>9J|I`sGWpDUehAw%LgsTe^S`MT|9?HcefQF4Mh1q2
+z#`gK&_xJDHVesfW%b$q_;%|Xg$4pvmxL@JPbM`-t72@we0-Kr@?JXZYXZy1mDll1G
+z(cbXU{xem|A3?Tkt-g3jxc)}1-+}IOpn8eqHQhhnGV0$0+VG%LRM7rC*I$A6K#2{;
+zyC-gE{d3Qp<B=?oJFn`}De2`Omb3pk;#vdb@8FV-syZcFbs1!cMNXKp|J_D*AoH4q
+z?t{1cK)#!O_C~8YNUVW@ksm0-_@2Mw`g4#qcelkYMv-BX1Ijb8*Z@fujtU^jApnXW
+z0fh%Z<q8f5fW|pAG$0u@s$n#gsGBtI$$!{xe!rYwzV6=tdA~A&sqcZ4ZRU%;+v>E1
+zk;1wl>cDO{P-@QK_Vw2v2{lkMonWB)!1p02VQ+{$TT^vlzQrd{QeC}u;nMBC58fUE
+zWrjfGvis%B-W})$ne`*ROgW$bNBVt*4iI<U-EOma8`|vBne-n4O-bn4sCMu8jLO!y
+zBS4)6Ps5J>mPo#HrfTv3e>VTB{$05)fB)UG`9LX#`9}^aetS}%KU@AovP{np!xm5m
+zn*Q{~+s~}^d-th5DDP|eBasBmTMf&?!;gu#{62T9LH_a84v_1*HyYeKZsC65z3^wC
+xrkF`bFYbH4hjG9E8KA)dCC4&=YDfWg`}Z&XxK5-}e%fJ>HcwYSmvv4FO#rP*V(<U}
+
+literal 1569
+zcmeAS@N?(olHy`uVBq!ia0y~yVEzDPAK+jEl8euF*a0cd0*}aIp!{_ZW^~e+T>%u7
+zEOCt}3C>R|DNig)WhgH%*UQYyE>2D?NY%?PN}v7CMv8%fb)Bb+V@L(#+q<eIHtsS9
+zKF%~yUv*~5dso-c=_mIaP1Y^WKF#AODIWZ6)uWw8GZ$HDz1#biCFiBT`SzbR_kQbE
+ze2tyK3AAg#zyUd>wllFcACI<AO|5j@WutxeW9BkupmW~r4V$HZIfsXz-~Q*9%l`HH
+z558Y;6^|{cwYob!P3w(4P|1Zp!+Se+?D!FJ;!47?{Co0#%dIc<wEX1;N}1jMyd`R_
+zS@`<v@gg7ozd!q1mJuk*w?N{tQ`e9A!AJH#7yeaW_;TrVxjS#m?7y$K2FluAl9Q9O
+z)7)PFh}|izYtat3JwSI{a1O5j^YQr8hx0jqNIaeiGNtPFvUJWL_2o4{cEdfZzytqx
+zzXUQF_L}NG0Le4*0|_QMARz#X=!OP%m>>rzT9E`<Y=C^Qpu>UhA_z9nUWhKR0tJw%
+z4hKMif-n^<NXRO%COjq~j3;Cg4oAb?gxe$}hvM@-X<kM*2^{1mpZP)I`{4E&W>Da3
+zoc`3h2g16f^Gp^L6%XG2W<GuT^!%1HJgh)&f_Kly*2VpHzn;~EF9bzWT;A5G=XWcg
+z&vl&#HgV6LyzS@X;^Y5cwF7BaxW@{LurE3gx}zMVsG-6i?D>xGI^ftjvKt)VANOTy
+z0M$AiotpYHZ2N6n^Y<0s*+9<vSa<8zttfRBB*hJ0$HAH$_Hcs}$a^F?RI##0wMj{j
+zzMOd+3rY?O_vC?TvuuS7#2w;DZrn4s9Aa2SbxqBmEndg4Sx~J6N?8K9t%LXl;e>sX
+zKo1DKPm%u+4=TLMy3M;5S%mKSo_OH6ggMiOXkZAR{XH`~JA1Cff7U+-4jd4+TMP`>
+z6?@8S%>Mu9X**N%<6-;UpFe+w?XuBj2xVnxIRDJQ`rXdwR*nC7fB4GRez{n^H7Zx{
+z*bV`p@hc`>58CrPXP*}1{*`g-_s>xJ_gv!f$(Lm&K)DO&yEf^_%SlS^Ovuc9x&6R@
+zG3RG`dp;a;zVxz7;&J558mCz^fyx~0GnW6fI_s@@Z+>iC+&>kd(7=I$1AkfXRHbZP
+S6?*0u$Q7QhelF{r5}E+Dr=xiQ
+
+diff --git a/gui/theme/portrait_hdpi/images/splashlogo.png b/gui/theme/portrait_hdpi/images/splashlogo.png
+index 42f516c955cfe9ad7e1711f79531402e6fd9d2e5..24b0c6387a50eb280d60be87b998af9a6ebf8224 100644
+GIT binary patch
+literal 7295
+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
+BEbIUP
+
+literal 10759
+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
+
+diff --git a/gui/theme/portrait_hdpi/images/splashteamwin.png b/gui/theme/portrait_hdpi/images/splashteamwin.png
+index 16a6d599428063fb659794b0703629b59c2c9804..a26e866601c9c1c408655b24cf4a3d0c9091b723 100644
+GIT binary patch
+literal 5923
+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
+a5zHA%AC2A%J6(RWJutDlS7Yq);(q{Vxx(83
+
+literal 902
+zcmeAS@N?(olHy`uVBq!ia0y~yU^)V1CvdO<Nh$Xfpa27Bfk$L9Q2sgyGdgL^t^f*3
+zmbgZg1m~xflqVLYGL)B>>t*I;7bhncr0V4trO$q6BgMeLEbQsx7*fIb_IBsQTMhzk
+z7xTKNxI`&2_3;EmX{^{*&U~Y|ZSJZ{eWscBSJ=zX4i(jXx-Hx!<n<&*28OvZObiSx
+zh71fGNem1EKsPCLFfup@@bhC6WoBql06N%_hk>C<0=oi-V~-;bPQSYA$%bURdD~Cy
+zVf!|x*Y@pQhrDXv4|8Patv_7cm-Od+@2cv#{^s@0J;~YrZ#WH>pLzY;I!xg4ja$Oi
+zOdUy%Z*C+3g%!G3Hzs%6Zd7m35IfSR`|Zd)hD8wq*4u7SRnZyAqfIw99-VhX*g=Fl
+z>9|;Rl0QRW4bL-Ms6F-0Ha+&1U{1wxe_3D%6|5;enW3?L@1lj@pC|u0f7U+m_U8Y;
+z56$~)fBfJ1&il`IEfW2{n9)9@U1Hs?<7<Gy)g!U)^Gh*c*zpM*28Ey@4=}W;#{8oN
+zG}DcT8EEE_4^zO_u>oVUBav!Mi(?OpZfmmzy`E&)!Z$xUZI8<{)9rt={O>cr_`mnV
+zoVvU7?WccNXa}ZN$2;HVA7*Bdm_M7hw&};;|82jT7#-^C<}v?b->AXHV93)HA;R1s
+z!RDyb#puA(tRQxjL7~l2pgV~{;IKl6t06;2qQH?w5)4NSIFbT+7?LDd$kW#Lg`fY)
+WY~2|ZcN>7NV(@hJb6Mw<&;$S%sWTb?
+
+diff --git a/gui/theme/portrait_hdpi/images/tab_3.png b/gui/theme/portrait_hdpi/images/tab_3.png
+index 0061b6bd87e59c03ec1b1929d51a2f4ef99052df..40312eb5f93efe6fc74af8620958611772555693 100644
+GIT binary patch
+literal 646
+zcmeAS@N?(olHy`uVBq!ia0y~yV6*_T6FAs_Warg97X}6<Ur!gukcv5PZ|x1#b`)s6
+zD5l0afkp9w!-EF`Or8@M^v(-vz4UA?OZ(=2$Le^{Nr{ucR+U$;0_ul=2k&p`mVG+@
+z{dH10bEI6kzPF5Z{sR|Y3De{^&p7Y2Zn$f2YjeKHOyK?Nzn|Z}IW6gAF1O?VBefid
+z^_ws7y5;E<xEBhWCFrRyl<tVBfA9^&(QLm^>h^Bk>+qwz5eF9<&gDMy?LepWhD8%k
+zY-RPk)4==1EwAdqokHe3N9XQY@`1kj2gIsw8S54-Gk-A6CnxAKOL`Uawkx+5?8{bS
+zs6X)az|A>K=1Wo+XEiY=amomIKWK<xVm~5ep)l<L<3<*~4%Gq&oyNf?b)EV9j_Q@G
+zepUUiiT-n+A*L|n;y&N~h6fop&SFaM0(&pBakc>$)0(uT$)G?e1P6j`!7_^nVkTQw
+z<Th;%WHr06$<p@PK37r81lPTVt6%L^Qz|;Z<@P8nbgT5Qul?_@&+q^4&wt)Io$<|F
+z9)ITd|Bo|;mkRCFTFCrsuB|Aap80X+@KP}lf7$LIyRzG6OMhm0cf9oiqsh#VUbpr%
+lTC0^E2zhst36>TP%&gydeBv~X_&tw7LY}UEF6*2UngF&B0LB0S
+
+literal 689
+zcmeAS@N?(olHy`uVBq!ia0y~yV6*_T8#vg2<ot=H$AA=Pfk$L9Q2sgyGdgL^t^f*3
+zmbgZg1m~xflqVLYGL)B>>t*I;7bhncr0V4trO$q6BgMeLWasJP7*fIb_O5Hult7W=
+z7u#P;L^DdC;@SE4)#{2(EjM_kAAMkVEc}wuVR_9vv3ciK{_0h@_9_3p9?$|Jz=mm8
+zqrQKw+WYj{-fJ7a{*m{c)V6+GR%K01P5#eG-{wDyR%V~I<o|}iwWZIBuirUm)u8hC
+zz3Y*c{;|c?dY+zcdAs&pDZQKbeXFO}wT!QJJ3Ar@6Fj^sbn`ausbYDwQ$_W)U*YGF
+zpi6B>8x=IO+59FoPF7)7_XIL{=BP+ocp4QT7%2}_P9E?Cs(>>PO40N{Q~))jDZM0>
+zmGD3%_3gsO$x}9USY!d&Zwg)Bm={bcimT4%nX@G1YSejsUESO>W(AW<GIMfrqBDc|
+z=BPZLR`ftca=Qu88o|QP4-Ph4drbz5Okq|(xnrq}h37Hds|P%d@-AP#Z0$Wc^MT6C
+zYuAtI{s#%IXUlugFnLPeojBe*vF!7f)bGfC{P^+h)BP*9>RB=@b=mpsTiEr|-FJPa
+zPD#IGw@=Lc@qsB{_)Gs@{d}jcx5MJ8!_+VQC0|cJ{`Oee{O-P=7Z`Q^F5PqX$I6c%
+zKl(l`@9eN$d-U7kcRTX^F6HN4sk&jc@0TQ(Jr5C43sh3U*w>Td)*H*B2vYCq>gTe~
+HDWM4f8c7&k
+
+diff --git a/gui/theme/portrait_hdpi/images/tab_4.png b/gui/theme/portrait_hdpi/images/tab_4.png
+index 27a3e71994e27f4fb6436a34c2cff85d1b1e59c7..17b26d3735eb3e74f2c31fac4874a185e569e457 100644
+GIT binary patch
+literal 600
+zcmeAS@N?(olHy`uVBq!ia0vp^uYfp#gAGUu?|=7!fq_Zh)5S5QV$R!Jdjqu{1zIm&
+zGxlsy;b3HEVs97lXksZi$f&q*?ee+vm+p8W<E@&k@_cpN*A*ZWfuO;8_gTNXy6PKm
+za(=AMEBhWTV{IN%cxZa(#dDmciWgSje!W{W-Fd?G<<pN(Hdkk{mV33`gO!W>Am1@7
+zu~&{um|BC~5Aq$kCI8AD$o~B8VA-)>>t6@Ea`}E+TcQ_p+gVhzM6z?MZpg$#6YfP^
+zZ-3P%@+>Q3)z6F9O<E0YdDn7ZHEGRVle0Q=(X3?#?%Ce8*NqSKTgk8T)z4X!%AB*v
+ziDBVjL=B%8-h1<I^{Tk}adPJW%?cd9`PQ0zvscq%$>6#g(rOtM9VPy%>mpA{#LckJ
+zi`TE@O0JTMl3%rwtJu`!s##!eL!!s&W#0pSUkhJzVX670Rrg*?ZgiSF(PQ<hGUxgK
+z{(SrJ^V6$uzw%z_{AliLyLn(<y3UnViz8OEaEEgH&u%__<72>TzofN7I@2>hK7Y_6
+zJ=t<$T@;6y-nApzXLl}?6Vjc2;y*7Wei`bHSf9$7IL*+S={`ur)78&qol`;+0Io>%
+AfB*mh
+
+literal 629
+zcmeAS@N?(olHy`uVBq!ia0vp^4}rLWgAGXjmF8;&Qk(@Ik;Opy>mbbNq%pe!C@5Lt
+z8c`CQpH@<ySd_|8US6)3nU`IhoLG>mmtT}V`<;yx0|OJ2r;B4q1>@U0rbV+IC5}Jj
+zO_sHC)LWwWA@jNP=316u@wUS)mbpJvn)LQG9XnIUeBSu;YN5;L{u~W@be|b$2`*sy
+zocnBA@xm_~uW0_Av}Li?VO!mvo}M}WuQmT?F1u2iacSPwvzGqrN_i{pGkX3G4h=02
+z+s*bzH8Z~5Vq(>+U3St%_x*#m*UN8QQ+P4aBk_7$apsQ|XV*_q+3Ua1+*P%7l5>Zz
+zk<-id@(Wdzr}P9&67+J@ILV=^JSC+C$To5UvLzP+**yV9PM&TWlEf%`dqdFcmym^%
+zXJ}|_zx2W-`Kc}9%I+FF#dMh5G&G<8DX6RaS8#?y)i%>aN<C=ff8{B6SZZs3etH_b
+zvO|7hN`sq*E8hi<r45Wy3q=eLbar-LUU}ocpjXxAe+<0=UGfVAy$&*)IB8Zi92VRr
+zJ4eLiz(Wput39&ndu1dgEoW|1es1%gp?u1hvI^cEwxzN2ODBhLNj%szdr2@~@oCTX
+z*D6)dY-_8yzA(?~<<D>IJO2GWeDc%T-Fy{im%LxPTUlAz{ZgDH&>;Jo4bS%e?)tkV
+n@1^(6qig@AAJV}WQ6Hpl%=&lw)CGZ6ps4h8^>bP0l+XkKoqO_J
+
+diff --git a/gui/theme/portrait_hdpi/images/toolkit_card.png b/gui/theme/portrait_hdpi/images/toolkit_card.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..32c9fe641ca4b90e0a1fc252e7b8108c5afa48ca
+GIT binary patch
+literal 3418
+zcmeAS@N?(olHy`uVBq!ia0y~yVE(|sz<7s)4JcB$&M^xpuITCF7*a9k?On?v>2MK;
+zi_1>;?Bvi4IW@IXHcm3Q^^%f=@dV+;EQxR2_%E@Z>x|IZWOu3idwU|#1Z2=)fB5pU
+z)wO>==3f2^6i@JtpJ$i9^~x?r{Tqx73>7NcY=5m7_3wb#DcUW6HZj(#-kBdCZ>PIU
+z4ygQ(n|%KJ`}+S5HYx7+IS|iLevyxX;ehfEiO<|EfBrPs3%*|@%fQg!US{+x-R;kw
+z2K$ckhd>n!_Oh*idOG&&KJdK@G&y0)(q$j(ed8kcFavdGsL%e{cK!A;-v_xf*@2p8
+zpS>AmU(590{v$}|<ujQtKQit&uN8j}<Q2@0pH+1z>{lUU{o#8xK!JpoiDzqVAIz-=
+z>2#Id`n98DehFI~*kGe&X5XGRl)nSIh#}1Qsm-6W+b;kuWVmf9|6v)(v<<s923H7I
+z09hOsvLEL40wo*nKlYg%Kli|GJAR<>YpKikwt@6GG&F!LXn5RE{@Vs9k@N0W?iV#+
+z95DzeJOKJg!QlWx6$2wkFC!Buz?fJ-%2_zTmI#a#4gc;{9qix!y?%R~FwpncKK%Lh
+z>3mrBOmG+-cqaTqcmG_Vctdp}(?}1g5t%$jJv~wig3*{Bjp@;f5m?ua<krB5F9a<3
+ze(3wpFSoDTv$y{Km&?H9aG?3u(u3b`)f{I*Y9z++R@{C8Y97ZX-}+s0VE&D4Q0pk?
+zfzRaIPT+RZbLM-wUw}dzc4cor|9%FfIrX%`ycN_oz1lN(AOGPaoO?Pzyi}juH?JA%
+zKkznyxs`pls*YqAJXZTKZz`yjTiTQJ?ql?ex$PjeH<!(+zF+=X_lpw9G0SFNzT`jo
+z|Kr#F`R)6w>S}+Myap-)HrC3G?x@R!&$nx|-`J1|YSqr!=CX(Xu&(frTK3BolR+)q
+zA1|lfes+GQ_=m#@-nKx#OhneJeff0<_z$1#xG(q_C}Pvpef+d|#k|^?4fl5nd^)V~
+z4Cvt<`r+?eq809xPviYDS6dO}*Yezh1@|M>AC$L%Z0b*G1@g=v@N-rHdGAhk9Rzg^
+dkU{;b{|wQ$??)tPHx+}#Jzf1=);T3K0RTO1k9q(A
+
+literal 0
+HcmV?d00001
+
+diff --git a/gui/theme/portrait_hdpi/splash.xml b/gui/theme/portrait_hdpi/splash.xml
+index f793afa..80a63b0 100644
+--- a/gui/theme/portrait_hdpi/splash.xml
++++ b/gui/theme/portrait_hdpi/splash.xml
+@@ -2,14 +2,16 @@
+ <recovery>
+ 	<details>
+ 		<resolution width="1080" height="1920"/>
+-		<author>TeamWin</author>
+-		<title>TWRP</title>
+-		<description>splash screen</description>
++		<author>BlueWolf</author>
++		<title>BlueWolf Recovery v1.0</title>
++		<description>BlueWolf OLED Splash</description>
+ 		<themeversion>{themeversion}</themeversion>
+ 	</details>
+ 
+ 	<resources>
+-		<font name="font_l" filename="RobotoCondensed-Regular.ttf" size="52"/>
++		<font name="font_xl" filename="RobotoCondensed-Regular.ttf" size="58"/>
++		<font name="font_l" filename="RobotoCondensed-Regular.ttf" size="44"/>
++		<font name="font_m" filename="RobotoCondensed-Regular.ttf" size="34"/>
+ 		<image name="splashlogo" filename="splashlogo" retainaspect="1"/>
+ 		<image name="splashteamwin" filename="splashteamwin" retainaspect="1"/>
+ 	</resources>
+@@ -17,35 +19,55 @@
+ 	<variables>
+ 		<variable name="screen_width" value="1080"/>
+ 		<variable name="screen_height" value="1920"/>
+-		<variable name="background_color" value="#222222"/>
+-		<variable name="header_color" value="#555555"/>
+-		<variable name="accent_color" value="#0090CA"/>
++		<variable name="background_color" value="#000000"/>
++		<variable name="accent_color" value="#00D4FF"/>
++		<variable name="text_color" value="#F2F7FA"/>
++		<variable name="muted_color" value="#7AA8B8"/>
+ 	</variables>
+ 
+ 	<pages>
+ 		<page name="splash">
+ 			<background color="%background_color%"/>
+ 
+-			<fill color="%header_color%">
+-				<placement x="0" y="0" w="%screen_width%" h="456"/>
++			<fill color="%accent_color%">
++				<placement x="0" y="0" w="%screen_width%" h="6"/>
+ 			</fill>
+ 
+ 			<image>
+ 				<image resource="splashlogo"/>
+-				<placement x="540" y="456" placement="4"/>
++				<placement x="540" y="680" placement="4"/>
+ 			</image>
+ 
+ 			<image>
+ 				<image resource="splashteamwin"/>
+-				<placement x="540" y="1540" placement="4"/>
++				<placement x="540" y="1030" placement="4"/>
+ 			</image>
+ 
+-			<text color="%header_color%">
++			<fill color="%accent_color%">
++				<placement x="340" y="1108" w="400" h="3"/>
++			</fill>
++
++			<text color="%text_color%">
+ 				<font resource="font_l"/>
+-				<placement x="540" y="1590" placement="5"/>
+-				<text>Recovery Project %tw_version%</text>
++				<placement x="540" y="1146" placement="5"/>
++				<text>BlueWolf Recovery v1.0</text>
+ 			</text>
++
++			<text color="%accent_color%">
++				<font resource="font_m"/>
++				<placement x="540" y="1220" placement="5"/>
++				<text>Realme C3 (RMX2020) • Android 12.1</text>
++			</text>
++
++			<text color="%muted_color%">
++				<font resource="font_m"/>
++				<placement x="540" y="1284" placement="5"/>
++				<text>Build: %tw_version%</text>
++			</text>
++
++			<fill color="%accent_color%">
++				<placement x="0" y="1914" w="%screen_width%" h="6"/>
++			</fill>
+ 		</page>
+ 	</pages>
+ </recovery>
+-
+diff --git a/gui/theme/portrait_hdpi/ui.xml b/gui/theme/portrait_hdpi/ui.xml
+index 104c3f6..780a67e 100755
+--- a/gui/theme/portrait_hdpi/ui.xml
++++ b/gui/theme/portrait_hdpi/ui.xml
+@@ -2,9 +2,9 @@
+ <recovery>
+ 	<details>
+ 		<resolution width="1080" height="1920"/>
+-		<author>TeamWin</author>
+-		<title>Backup Naowz</title>
+-		<description>Default basic theme</description>
++		<author>BlueWolf</author>
++		<title>BlueWolf Recovery v1.0</title>
++		<description>BlueWolf OLED Cyan Theme</description>
+ 		<preview>preview.png</preview>
+ 		<themeversion>{themeversion}</themeversion>
+ 	</details>
+@@ -17,6 +17,7 @@
+ 		<font name="font_l" filename="RobotoCondensed-Regular.ttf" size="54"/>
+ 		<font name="font_m" filename="RobotoCondensed-Regular.ttf" size="42"/>
+ 		<font name="font_s" filename="RobotoCondensed-Regular.ttf" size="36"/>
++		<font name="font_xs" filename="RobotoCondensed-Regular.ttf" size="28"/>
+ 		<font name="fixed" filename="DroidSansMono.ttf" size="30"/>
+ 
+ 		<font name="keylabel" filename="RobotoCondensed-Regular.ttf" size="64"/>
+@@ -27,6 +28,7 @@
+ 		<image name="main_button" filename="main_button"/>
+ 		<image name="main_button_half_height" filename="main_button_half_height"/>
+ 		<image name="main_button_half_height_full_width" filename="main_button_half_height_full_width"/>
++		<image name="toolkit_card" filename="toolkit_card"/>
+ 		<image name="fab_selectfolder" filename="fab_selectfolder" retainaspect="1"/>
+ 		<image name="tab_3" filename="tab_3"/>
+ 		<image name="tab_4" filename="tab_4"/>
+@@ -177,22 +179,22 @@
+ 		<variable name="navbar_btn_y" value="1856"/>
+ 		<variable name="keyboard_y" value="1149"/>
+ 		<variable name="keyboard_terminal_y" value="1053"/>
+-		<variable name="background_color" value="#1A1A1A"/>
+-		<variable name="accent_color" value="#0090CA"/>
+-		<variable name="accent_color_semitransparent" value="#0090CA30"/>
+-		<variable name="text_color" value="#EEEEEE"/>
+-		<variable name="text_button_color" value="#EEEEEE"/>
++		<variable name="background_color" value="#000000"/>
++		<variable name="accent_color" value="#00D4FF"/>
++		<variable name="accent_color_semitransparent" value="#00D4FF30"/>
++		<variable name="text_color" value="#F2F7FA"/>
++		<variable name="text_button_color" value="#FFFFFF"/>
+ 		<variable name="text_success_color" value="#76FF03"/>
+ 		<variable name="text_fail_color" value="#FF0101"/>
+-		<variable name="highlight_color" value="#1A1A1A80"/>
+-		<variable name="caps_highlight_color" value="#22222280"/>
++		<variable name="highlight_color" value="#00D4FF33"/>
++		<variable name="caps_highlight_color" value="#00D4FF44"/>
+ 		<variable name="transparent" value="#00000000"/>
+ 		<variable name="semi_transparent" value="#00000099"/>
+ 		<variable name="warning" value="#F8F8A0"/>
+ 		<variable name="error" value="#FF0101"/>
+-		<variable name="highlight" value="#0090CA"/>
+-		<variable name="fileselector_linecolor" value="#555555"/>
+-		<variable name="fileselector_highlight_color" value="#555555"/>
++		<variable name="highlight" value="#00D4FF"/>
++		<variable name="fileselector_linecolor" value="#182834"/>
++		<variable name="fileselector_highlight_color" value="#00D4FF30"/>
+ 		<variable name="fileselector_separatorheight" value="2"/>
+ 		<variable name="fileselector_spacing" value="0"/>
+ 		<variable name="fileselector_install_height" value="1152"/>
+@@ -242,10 +244,14 @@
+ 		<template name="page">
+ 			<background color="%background_color%"/>
+ 
+-			<fill color="%accent_color%">
++			<fill color="#000000">
+ 				<placement x="0" y="0" w="%screen_width%" h="%header_height%"/>
+ 			</fill>
+ 
++			<fill color="%accent_color%">
++				<placement x="0" y="252" w="%screen_width%" h="4"/>
++			</fill>
++
+ 			<image>
+ 				<condition var1="tw_busy" var2="1"/>
+ 				<image resource="logo"/>
+@@ -626,9 +632,9 @@
+ 				<condition var1="tw_hide_kb" var2="0"/>
+ 				<placement x="0" y="%keyboard_terminal_y%" w="%screen_width%" h="96"/>
+ 				<keymargin x="0" y="0"/>
+-				<background color="#111111"/>
+-				<key-alphanumeric color="#111111" font="keylabel" textcolor="#EEEEEE"/>
+-				<key-other color="#111111" font="keylabel-small" textcolor="#5b5b5bff"/>
++				<background color="#000000"/>
++				<key-alphanumeric color="#080E14" font="keylabel" textcolor="#EEEEEE"/>
++				<key-other color="#05090D" font="keylabel-small" textcolor="#5b5b5bff"/>
+ 				<longpress font="keylabel-longpress" textcolor="#5b5b5bff" x="12" y="0"/>
+ 				<keylabel key="0:k:29" text="Ctrl"/>
+ 				<keylabel key="0:c:27" text="Esc"/>
+@@ -651,9 +657,9 @@
+ 				<condition var1="tw_hide_kb" var2="0"/>
+ 				<placement x="0" y="%keyboard_y%" w="1080" h="644"/>
+ 				<keymargin x="8" y="8"/>
+-				<background color="#111111"/>
+-				<key-alphanumeric color="#111111" font="keylabel" textcolor="#EEEEEE"/>
+-				<key-other color="#111111" font="keylabel-small" textcolor="#5b5b5bff"/>
++				<background color="#000000"/>
++				<key-alphanumeric color="#080E14" font="keylabel" textcolor="#EEEEEE"/>
++				<key-other color="#05090D" font="keylabel-small" textcolor="#5b5b5bff"/>
+ 				<longpress font="keylabel-longpress" textcolor="#5b5b5bff" x="12" y="0"/>
+ 				<keylabel key="0:c:8" text="Bksp" resource="backspace"/>
+ 				<keylabel key="0:action" text="Enter" resource="enter"/>
+@@ -704,9 +710,9 @@
+ 				<condition var1="tw_hide_kb" var2="0"/>
+ 				<placement x="0" y="%keyboard_y%" w="1080" h="644"/>
+ 				<keymargin x="8" y="8"/>
+-				<background color="#111111"/>
+-				<key-alphanumeric color="#111111" font="keylabel" textcolor="#EEEEEE"/>
+-				<key-other color="#111111" font="keylabel-small" textcolor="#5b5b5bff"/>
++				<background color="#000000"/>
++				<key-alphanumeric color="#080E14" font="keylabel" textcolor="#EEEEEE"/>
++				<key-other color="#05090D" font="keylabel-small" textcolor="#5b5b5bff"/>
+ 				<longpress font="keylabel-longpress" textcolor="#5b5b5bff" x="12" y="0"/>
+ 				<keylabel key="0:c:8" text="Bksp" resource="backspace"/>
+ 				<keylabel key="0:action" text="Enter" resource="enter"/>
+@@ -723,4 +729,354 @@
+ 			</keyboard>
+ 		</template>
+ 	</templates>
+-</recovery>
++	<pages>
++		<page name="main2">
++			<template name="page"/>
++
++			<text style="text_l">
++				<placement x="%col1_x_header%" y="%row3_header_y%"/>
++				<text>BlueWolf Recovery v1.0</text>
++			</text>
++
++			<text style="text_m_accent">
++				<placement x="%col1_x_header%" y="%row4_header_y%"/>
++				<text>System Ready</text>
++			</text>
++
++			<button style="main_button">
++				<placement x="%indent%" y="276"/>
++				<text>{@install_btn=Install}</text>
++				<actions>
++					<action function="queueclear"/>
++					<action function="set">tw_selectimage=0</action>
++					<action function="page">install</action>
++				</actions>
++			</button>
++
++			<button style="main_button">
++				<placement x="%center_x%" y="276"/>
++				<text>{@wipe_btn=Wipe}</text>
++				<action function="page">wipe</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%indent%" y="524"/>
++				<text>{@backup_btn=Backup}</text>
++				<action function="page">backup</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%center_x%" y="524"/>
++				<text>{@restore_btn=Restore}</text>
++				<action function="page">restore</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%indent%" y="772"/>
++				<text>{@mount_btn=Mount}</text>
++				<action function="page">mount</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%center_x%" y="772"/>
++				<text>{@settings_btn=Settings}</text>
++				<action function="page">settings</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%indent%" y="1020"/>
++				<text>{@advanced_btn=Advanced}</text>
++				<action function="page">advanced</action>
++			</button>
++
++			<button style="main_button">
++				<placement x="%center_x%" y="1020"/>
++				<text>{@reboot_btn=Reboot}</text>
++				<action function="page">reboot</action>
++			</button>
++
++			<image>
++				<image resource="toolkit_card"/>
++				<placement x="%indent%" y="1288"/>
++			</image>
++
++			<text color="%accent_color%">
++				<font resource="font_xs"/>
++				<placement x="68" y="1312"/>
++				<text>BLUEWOLF TOOLKIT / ADVANCED</text>
++			</text>
++
++			<button>
++				<highlight color="%highlight_color%"/>
++				<placement x="812" y="1300" w="208" h="56"/>
++				<font resource="font_xs" color="%accent_color%"/>
++				<text>MORE TOOLS &gt;</text>
++				<action function="page">advanced</action>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%indent%" y="1384"/>
++				<text>Backup IMEI</text>
++				<actions>
++					<action function="set">tw_back=main2</action>
++					<action function="set">tw_terminal_location=/</action>
++					<action function="set">tw_action=terminalcommand</action>
++					<action function="set">tw_action_param=/sbin/backup_imei.sh</action>
++					<action function="set">tw_has_action2=0</action>
++					<action function="set">tw_has_cancel=0</action>
++					<action function="set">tw_text1=Backup IMEI / NVRAM?</action>
++					<action function="set">tw_text2=Creates flashable restore zip in /sdcard/BlueWolf/</action>
++					<action function="set">tw_action_text1=Backing up IMEI / NVRAM...</action>
++					<action function="set">tw_action_text2=Dumping calibration partitions</action>
++					<action function="set">tw_complete_text1=IMEI Backup Complete</action>
++					<action function="set">tw_slider_text=Swipe to Run</action>
++					<action function="page">confirm_action</action>
++				</actions>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%center_x%" y="1384"/>
++				<text>Patch VBMeta</text>
++				<actions>
++					<action function="set">tw_back=main2</action>
++					<action function="set">tw_terminal_location=/</action>
++					<action function="set">tw_action=terminalcommand</action>
++					<action function="set">tw_action_param=/sbin/patch_vbmeta.sh</action>
++					<action function="set">tw_has_action2=0</action>
++					<action function="set">tw_has_cancel=0</action>
++					<action function="set">tw_text1=Patch VBMeta (Disable AVB)?</action>
++					<action function="set">tw_text2=Sets AVB flags=3 on vbmeta partitions</action>
++					<action function="set">tw_action_text1=Patching VBMeta...</action>
++					<action function="set">tw_action_text2=Disabling AVB verification</action>
++					<action function="set">tw_complete_text1=VBMeta Patched</action>
++					<action function="set">tw_slider_text=Swipe to Run</action>
++					<action function="page">confirm_action</action>
++				</actions>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%indent%" y="1564"/>
++				<text>Disable Verity</text>
++				<actions>
++					<action function="set">tw_back=main2</action>
++					<action function="set">tw_terminal_location=/</action>
++					<action function="set">tw_action=terminalcommand</action>
++					<action function="set">tw_action_param=/sbin/disable_verity.sh</action>
++					<action function="set">tw_has_action2=0</action>
++					<action function="set">tw_has_cancel=0</action>
++					<action function="set">tw_text1=Disable dm-verity?</action>
++					<action function="set">tw_text2=Patches vbmeta and boot verity flags</action>
++					<action function="set">tw_action_text1=Disabling dm-verity...</action>
++					<action function="set">tw_action_text2=Patching vbmeta &amp; boot</action>
++					<action function="set">tw_complete_text1=dm-verity Disabled</action>
++					<action function="set">tw_slider_text=Swipe to Run</action>
++					<action function="page">confirm_action</action>
++				</actions>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%center_x%" y="1564"/>
++				<text>Root Manager</text>
++				<actions>
++					<action function="set">tw_back=main2</action>
++					<action function="set">tw_terminal_location=/</action>
++					<action function="set">tw_action=terminalcommand</action>
++					<action function="set">tw_action_param=/sbin/root_mgr.sh</action>
++					<action function="set">tw_has_action2=0</action>
++					<action function="set">tw_has_cancel=0</action>
++					<action function="set">tw_text1=Run Root Manager?</action>
++					<action function="set">tw_text2=Cleans/disables modules &amp; checks boot root</action>
++					<action function="set">tw_action_text1=Running Root Manager...</action>
++					<action function="set">tw_action_text2=KernelSU / Magisk Toolkit</action>
++					<action function="set">tw_complete_text1=Root Manager Complete</action>
++					<action function="set">tw_slider_text=Swipe to Run</action>
++					<action function="page">confirm_action</action>
++				</actions>
++			</button>
++		</page>
++
++		<page name="advanced">
++			<template name="page"/>
++
++			<text style="text_l">
++				<placement x="%col1_x_header%" y="%row3_header_y%"/>
++				<text>{@advanced_hdr=Advanced}</text>
++			</text>
++
++			<button style="main_button_half_height">
++				<placement x="%indent%" y="%row2a_y%"/>
++				<text>{@copy_log_btn=Copy Log}</text>
++				<action function="page">copylog</action>
++			</button>
++
++			<button style="main_button_half_height">
++				<condition var1="tw_has_data_media" var2="1"/>
++				<placement x="%center_x%" y="%row2a_y%"/>
++				<text>{@adb_sideload_btn=ADB Sideload}</text>
++				<action function="page">sideload</action>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%indent%" y="544"/>
++				<text>{@terminal_btn=Terminal}</text>
++				<action function="page">terminalcommand</action>
++			</button>
++
++			<button style="main_button_half_height">
++				<placement x="%center_x%" y="544"/>
++				<text>{@file_manager_btn=File Manager}</text>
++				<action function="page">filemanagerlist</action>
++			</button>
++
++			<listbox style="advanced_listbox">
++				<placement x="%indent%" y="736" w="%content_width%" h="1020"/>
++				<listitem name="BlueWolf: Backup IMEI / NVRAM">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/backup_imei.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Backup IMEI / NVRAM?</action>
++						<action function="set">tw_text2=Creates flashable restore zip in /sdcard/BlueWolf/</action>
++						<action function="set">tw_action_text1=Backing up IMEI / NVRAM...</action>
++						<action function="set">tw_complete_text1=IMEI Backup Complete</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="BlueWolf: Patch VBMeta (Disable AVB)">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/patch_vbmeta.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Patch VBMeta (Disable AVB)?</action>
++						<action function="set">tw_text2=Sets AVB flags=3 on vbmeta partitions</action>
++						<action function="set">tw_action_text1=Patching VBMeta...</action>
++						<action function="set">tw_complete_text1=VBMeta Patched</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="BlueWolf: Disable dm-verity">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/disable_verity.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Disable dm-verity?</action>
++						<action function="set">tw_text2=Patches vbmeta and boot verity flags</action>
++						<action function="set">tw_action_text1=Disabling dm-verity...</action>
++						<action function="set">tw_complete_text1=dm-verity Disabled</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="BlueWolf: Root Manager (KSU / Magisk)">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/root_mgr.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Run Root Manager?</action>
++						<action function="set">tw_text2=Cleans/disables modules &amp; checks boot root</action>
++						<action function="set">tw_action_text1=Running Root Manager...</action>
++						<action function="set">tw_complete_text1=Root Manager Complete</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="BlueWolf: LK Patcher (Unlock/DM-Verity/State)">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/lkpatch.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Run LK Patcher?</action>
++						<action function="set">tw_text2=Backs up &amp; patches lk bootloader partition</action>
++						<action function="set">tw_action_text1=Patching LK...</action>
++						<action function="set">tw_complete_text1=LK Patch Complete</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="BlueWolf: Grab Debug Logs (dmesg/pstore/recovery)">
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_terminal_location=/</action>
++						<action function="set">tw_action=terminalcommand</action>
++						<action function="set">tw_action_param=/sbin/grab_logs.sh</action>
++						<action function="set">tw_has_action2=0</action>
++						<action function="set">tw_has_cancel=0</action>
++						<action function="set">tw_text1=Collect BlueWolf Debug Logs?</action>
++						<action function="set">tw_text2=Dumps dmesg, pstore, and recovery.log</action>
++						<action function="set">tw_action_text1=Collecting Logs...</action>
++						<action function="set">tw_complete_text1=Logs Saved to /sdcard/BlueWolf/</action>
++						<action function="set">tw_slider_text=Swipe to Run</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++				<listitem name="{@change_twrp_folder_btn=Change Backup Folder}">
++					<condition var1="tw_is_decrypted" var2="1"/>
++					<action function="page">changeTwrpFolder</action>
++				</listitem>
++				<listitem name="{@decrypt_users=Decrypt Users}">
++					<conditions>
++						<condition var1="tw_is_fbe" var2="1"/>
++						<condition var1="tw_all_users_decrypted" var2="0"/>
++					</conditions>
++					<actions>
++						<action function="set">tw_crypto_user_id=</action>
++						<action function="page">decrypt_users</action>
++					</actions>
++				</listitem>
++				<listitem name="{@reload_theme_btn=Reload Theme}">
++					<action function="reload"/>
++				</listitem>
++				<listitem name="{@part_sd_btn=Partition SD Card}">
++					<condition var1="tw_allow_partition_sdcard" var2="1"/>
++					<actions>
++						<action function="set">partitionlisterror=0</action>
++						<action function="page">partsdcardsel</action>
++					</actions>
++				</listitem>
++				<listitem name="{@fix_context_btn=Fix Contexts}">
++					<condition var1="tw_has_data_media" var2="1"/>
++					<action function="page">fixcontexts</action>
++				</listitem>
++				<listitem name="{@unmap_super_devices=Unmap Super Devices}">
++					<condition var1="tw_is_super" op="=" var2="1"/>
++					<actions>
++						<action function="set">tw_back=advanced</action>
++						<action function="set">tw_action=unmapsuperdevices</action>
++						<action function="set">tw_text1={@unmap_super_devices_confirm=Unmap all Super Devices?}</action>
++						<action function="set">tw_action_text1={@unmapping_super_devices=Unmapping Super Devices...}</action>
++						<action function="set">tw_complete_text1={@unmap_super_devices_complete=Unmapped all Super Devices}</action>
++						<action function="set">tw_slider_text={@swipe_to_confirm=Swipe to Confirm}</action>
++						<action function="page">confirm_action</action>
++					</actions>
++				</listitem>
++			</listbox>
++
++			<action>
++				<touch key="home"/>
++				<action function="page">main</action>
++			</action>
++
++			<action>
++				<touch key="back"/>
++				<action function="page">main</action>
++			</action>
++		</page>
++	</pages>
++</recovery>
+\ No newline at end of file
+diff --git a/variables.h b/variables.h
+index cfc8687..b95aa48 100755
+--- a/variables.h
++++ b/variables.h
+@@ -17,10 +17,10 @@
+ #ifndef _VARIABLES_HEADER_
+ #define _VARIABLES_HEADER_
+ 
+-#define TW_MAIN_VERSION_STR       "3.7.1_12"
++#define TW_MAIN_VERSION_STR       "BlueWolf Recovery v1.0"
+ #define TW_VERSION_STR TW_MAIN_VERSION_STR TW_DEVICE_VERSION
+ #define TW_SETTINGS_FILE            ".twrps"
+-#define TW_RECOVERY_NAME            "TWRP"
++#define TW_RECOVERY_NAME            "BlueWolf"
+ #define TW_DEFAULT_RECOVERY_FOLDER  "/" TW_RECOVERY_NAME
+ #define TW_STORAGE_PATH             "/data/recovery/"
+ #define TW_USE_COMPRESSION_VAR      "tw_use_compression"
