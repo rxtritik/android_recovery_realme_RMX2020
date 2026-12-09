@@ -20,10 +20,10 @@ system_ext      /system_ext             ext4            display="System_ext";log
 /tee1            emmc      /dev/block/by-name/tee1        
 /tee2            emmc      /dev/block/by-name/tee2        
 /persistent      emmc      /dev/block/by-name/frp         
-/bootloader      emmc      /dev/block/by-name/lk          
-/bootloader2     emmc      /dev/block/by-name/lk2         
+/bootloader      emmc      /dev/block/by-name/lk          flags=display="LK";backup=1;flashimg=1;
+/bootloader2     emmc      /dev/block/by-name/lk2         flags=display="LK2";backup=1;flashimg=1;
 /expdb           emmc      /dev/block/by-name/expdb
-/seccfg          emmc      /dev/block/by-name/seccfg
+/seccfg          emmc      /dev/block/by-name/seccfg      flags=display="Seccfg";backup=1;
 /para            emmc      /dev/block/by-name/para
 
 # IMEI and modem related
@@ -34,7 +34,8 @@ system_ext      /system_ext             ext4            display="System_ext";log
 /nvram           emmc      /dev/block/by-name/nvram       flags=display="NvRam";backup=1;
 /nvdata          ext4      /dev/block/by-name/nvdata      flags=display="NvData";backup=1;subpartitionof=/nvram;
 /nvcfg           ext4      /dev/block/by-name/nvcfg       flags=display="NvCfg";backup=1;subpartitionof=/nvram;
-/proinfo         emmc      /dev/block/by-name/proinfo     
+/proinfo         emmc      /dev/block/by-name/proinfo     flags=display="Proinfo";backup=1;
+/md1img          emmc      /dev/block/by-name/md1img      flags=display="MD1IMG";backup=1;flashimg=1;
 
 # Removable storage
 # mount point    fstype    device                       device2               flags

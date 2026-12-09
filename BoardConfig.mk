@@ -135,6 +135,10 @@ TW_PREPARE_DATA_MEDIA_EARLY := true
 
 # Haptics
 TW_SUPPORT_INPUT_AIDL_HAPTICS := true
+TW_HAS_VIBRATOR := true
+TW_HAS_FLASHLIGHT := true
+TW_FLASHLIGHT_PATH := "/sys/devices/virtual/flashlight_core/flashlight/flashlight_strobe"
+
 
 # Additional binaries & libraries needed for recovery
 TARGET_RECOVERY_DEVICE_MODULES += \
